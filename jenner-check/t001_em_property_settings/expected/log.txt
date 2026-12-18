@@ -1,0 +1,32 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          %global EM_PMML;
+5          %let EM_PMML = N;
+6          %global EM_ASSESS;
+7          %let EM_ASSESS = Y;
+8          %global EM_GROUPASSESS;
+9          %let EM_GROUPASSESS = Y;
+10         %global HPDM_NODES;
+11         %let HPDM_NODES =;
+12         %global HPDM_NTHREADS;
+13         %let HPDM_NTHREADS =;
+14         %global EM_ADVISOR_MAXOBS;
+15         %let EM_ADVISOR_MAXOBS = 1000000;
+16         %global HPDM_COMMIT;
+17         %let HPDM_COMMIT =;
+18         %global EM_DECMETA_MAXLEVELS;
+19         %let EM_DECMETA_MAXLEVELS = 32;
+20         %global EM_NUMTASK;
+21         %let EM_NUMTASK = DEFAULT;
+22         %global EM_VIEW_BUFSIZE;
+23         %let EM_VIEW_BUFSIZE = 64;
+24         %global EM_EXPLOREOBS_MAX;
+25         %let EM_EXPLOREOBS_MAX = 20000;
+26         %global HPDM_SAMPLESIZE;
+27         %let HPDM_SAMPLESIZE = 10000;
+28         %global EM_MAXGROUPASSESS;
+29         %let EM_MAXGROUPASSESS =;
+30         %global EM_TRAIN_MAXLEVELS;
+31         %let EM_TRAIN_MAXLEVELS = 1000;

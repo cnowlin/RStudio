@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_em_property_settings",
+  "source_file": "PROPERTY.sas",
+  "source_blob_sha": "831bb5ff0c33372f6a63e940608862ab9eb30390",
+  "source_commit": "73f9f80d56938b8214dc5a0c93a7fcab692abb43",
+  "notes": "Enterprise Miner project property macro variables; script is byte-identical to upstream, no data needed."
+}
